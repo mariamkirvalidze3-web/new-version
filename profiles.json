@@ -1,1 +1,25 @@
-{}
+{
+    "a5dabd3c": {
+        "id": "a5dabd3c",
+        "name": "მარიამ კირვალიძე",
+        "bio": "ara",
+        "languages": [
+            "ინგლისური"
+        ],
+        "teach": [
+            {
+                "category": "დიზაინი",
+                "skill": "Photoshop",
+                "level": "მაღალი"
+            }
+        ],
+        "learn": [
+            {
+                "category": "ენები",
+                "skill": "ფრანგული",
+                "level": "დამწყები"
+            }
+        ],
+        "photo": "uploads/a5dabd3c_cfe60c38.png"
+    }
+}
